@@ -1,19 +1,26 @@
 # Kiril Zdravkov
 
-I automate the work that shouldn’t exist. I build with AI agents and use what I build, from keeping my own books to finding a task I mentioned in a voice note. I also use C# in Unity to build 3D gameplay and level design tools.
+I automate the work that shouldn’t exist. I use AI agents to build tools for my own bookkeeping and voice notes. I also build 3D gameplay and level design tools in Unity with C#.
 
-[Portfolio](https://kirilzdravkov.com/) · [LinkedIn](https://www.linkedin.com/in/kirilzdravkov) · [Email](mailto:hello@kirilzdravkov.com)
+[Portfolio](https://kirilzdravkov.com/) · [KZ Development](https://kzdevelopment.org/) · [LinkedIn](https://www.linkedin.com/in/kirilzdravkov) · [Email](mailto:hello@kirilzdravkov.com)
 
-## Selected projects
+## Receipt Dashboard
 
-**[Receipt Dashboard](https://kirilzdravkov.com/#app-finance)**  
-I use this for my daily bookkeeping. When I import a bank statement, I can match a deposit to the invoice it pays and see which transactions still need review.
+I use this every day to match bank deposits to invoices and see who still owes me money.
 
-**Voice Notes**  
-I can trace a task back to the words that prompted it. In my tests, removing background noise made the transcripts less accurate, so I transcribe the original on my GPU and clean up the copy I listen to.
+![Receipt Dashboard shows an overdue invoice, the balance still owed, and a year of spending in a line chart.](assets/receipt-dashboard.png)
 
-**[Tools Hub](https://kirilzdravkov.com/#app-tools)**  
-I run 26 tools on my server behind one login. When someone needs one of them, I can give them access to just that app.
+*All screenshots use fictional data.*
+
+I may release an open-source version if there’s enough interest and I have time. [Would you use it?](mailto:hello@kirilzdravkov.com?subject=Receipt%20Dashboard)
+
+## Tools Hub
+
+I run 26 tools behind one login on my server. Each person sees only the apps and reports I share with them.
+
+![Tools Hub gives a demo user access to Receipt Dashboard, a document parser (MinerU), VBS Workbench, and three reports.](assets/tools-hub.png)
+
+**Voice Notes** turns recordings into tasks I can trace back to the words I said. Removing background noise hurt transcription accuracy, so I transcribe the original on my GPU and clean up the audio for playback.
 
 ## GitHub stats
 
