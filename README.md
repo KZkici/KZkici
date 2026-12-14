@@ -10,15 +10,15 @@ I use this every day to match bank deposits to invoices and see who still owes m
 
 ![Receipt Dashboard shows an overdue invoice, the balance still owed, and a year of spending in a line chart.](assets/receipt-dashboard.png)
 
-*All screenshots use fictional data.*
+*The client names and amounts shown here are fictional.*
 
 I may release an open-source version if there’s enough interest and I have time. [Would you use it?](mailto:hello@kirilzdravkov.com?subject=Receipt%20Dashboard)
 
 ## Tools Hub
 
-I run 26 tools behind one login on my server. Each person sees only the apps and reports I share with them.
+I run 23 apps and reports behind one login. Each person sees only what I share with them. Here are nine of my tools.
 
-![Tools Hub gives a demo user access to Receipt Dashboard, a document parser (MinerU), VBS Workbench, and three reports.](assets/tools-hub.png)
+![Tools Hub shows nine highlights, including Voice Notes, a knowledge graph, MinerU (AnyDoc), VBS Workbench, GitNexus, and Agent Sessions.](assets/tools-hub.png)
 
 **Voice Notes** turns recordings into tasks I can trace back to the words I said. Removing background noise hurt transcription accuracy, so I transcribe the original on my GPU and clean up the audio for playback.
 
