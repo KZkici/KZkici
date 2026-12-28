@@ -2,7 +2,7 @@
 
 I automate the work that shouldn’t exist. I use AI agents to build tools for my own bookkeeping and voice notes. I also build 3D gameplay and level design tools in Unity with C#.
 
-[Portfolio](https://kirilzdravkov.com/) · [KZ Development](https://kzdevelopment.org/) · [LinkedIn](https://www.linkedin.com/in/kirilzdravkov) · [Email](mailto:hello@kirilzdravkov.com)
+[Portfolio](https://kirilzdravkov.com/) · [KZ Development](https://kzdevelopment.org/) · [LinkedIn](https://www.linkedin.com/in/kirilzdravkov) · [Email](mailto:hello@kzdevelopment.org)
 
 ## Receipt Dashboard
 
@@ -12,7 +12,7 @@ I use this every day to match bank deposits to invoices and see who still owes m
 
 *The client names and amounts shown here are fictional.*
 
-I may release an open-source version if there’s enough interest and I have time. [Would you use it?](mailto:hello@kirilzdravkov.com?subject=Receipt%20Dashboard)
+I may release an open-source version if there’s enough interest and I have time. [Would you use it?](mailto:hello@kzdevelopment.org?subject=Receipt%20Dashboard)
 
 ## Tools Hub
 
